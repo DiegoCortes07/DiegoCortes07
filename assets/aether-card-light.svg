@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 202" width="880" height="202" role="img" aria-label="Aether — Centro de mando local en terminal para agentes de programación">
+  <defs>
+    <linearGradient id="aether-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <clipPath id="aether-clip-light">
+      <rect x="1" y="1" width="878" height="200" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#aether-clip-light)">
+    <rect x="1" y="1" width="878" height="200" rx="14" fill="url(#aether-bg-light)" />
+    <!-- Left accent spine -->
+    <rect x="1" y="20" width="4" height="162" rx="2" fill="#0284C7" />
+
+    <!-- Top pills -->
+    <rect x="32" y="24" width="218" height="24" rx="12" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1" />
+    <circle cx="46" cy="36" r="3.5" fill="#16A34A" />
+    <text x="58" y="40" fill="#166534" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">PROYECTO INSIGNIA · PÚBLICO</text>
+
+    <rect x="260" y="24" width="66" height="24" rx="12" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1" />
+    <text x="293" y="40" text-anchor="middle" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600">v1.1.0</text>
+
+    <!-- Title & description -->
+    <text x="32" y="80" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6">Aether</text>
+    <text x="32" y="106" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Centro de mando local en terminal (TUI) para observar,</text>
+    <text x="32" y="126" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">coordinar y aislar en worktrees agentes de programación.</text>
+
+    <!-- Stack tags -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#0369A1">
+      <rect x="32" y="148" width="48" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="56" y="164" text-anchor="middle">Rust</text>
+
+      <rect x="88" y="148" width="68" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="122" y="164" text-anchor="middle">Ratatui</text>
+
+      <rect x="164" y="148" width="98" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="213" y="164" text-anchor="middle">PTY / ConPTY</text>
+
+      <rect x="270" y="148" width="60" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="300" y="164" text-anchor="middle">SQLite</text>
+
+      <rect x="338" y="148" width="80" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="378" y="164" text-anchor="middle">Worktrees</text>
+
+      <rect x="426" y="148" width="44" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="448" y="164" text-anchor="middle">MCP</text>
+    </g>
+
+    <!-- Right architecture blueprint -->
+    <rect x="504" y="22" width="346" height="158" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <circle cx="520" cy="36" r="3" fill="#94A3B8" />
+    <circle cx="531" cy="36" r="3" fill="#94A3B8" />
+    <circle cx="542" cy="36" r="3" fill="#94A3B8" />
+    <text x="834" y="40" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">arquitectura · 3 límites</text>
+    <line x1="504" y1="49" x2="850" y2="49" stroke="#CBD5E1" stroke-width="1" />
+
+    <!-- Layer 1: Observer -> SQLite -->
+    <rect x="520" y="60" width="166" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="603" y="79" text-anchor="middle" fill="#1E293B" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">aether-observer</text>
+
+    <line x1="686" y1="75" x2="714" y2="75" stroke="#0284C7" stroke-width="1.2" />
+    <polygon points="714,72 720,75 714,78" fill="#0284C7" />
+
+    <rect x="722" y="60" width="112" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="778" y="79" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">SQLite DB</text>
+
+    <!-- Layer 2: Terminal host -->
+    <rect x="520" y="99" width="314" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="677" y="117" text-anchor="middle" fill="#1E293B" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Host PTY / ConPTY · procesos independientes</text>
+
+    <!-- Layer 3: TUI + AETHER -->
+    <rect x="520" y="136" width="314" height="32" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.7" />
+    <text x="677" y="156" text-anchor="middle" fill="#0C4A6E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">aether-tui · Radar + Worktrees + MCP</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="200" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+</svg>
